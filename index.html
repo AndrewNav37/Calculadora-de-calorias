@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Zona Fit</title>
+        <meta name="description" content="Calculadora de calorías diarias y macronutrientes con la fórmula de Harris-Benedict.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/styles/styles.css">
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Cypriot&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=cake,switch_account,scale,weight,square_foot" />
+        <script src="/js/app.js" defer></script>
+    </head>
+    <body>
+        <header id="header">
+            <div class="logo-header">
+                <img src="image/logo.png" alt="Logo de Zona Fit">
+            </div>
+            <div class="menu">
+                <nav>
+                    <a href="#header">Home</a>
+                    <a href="#calculate">Calcular</a>
+                    <a href="#about">Acerca de</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section>
+                <div class="about-h2">
+                    <h2>Calculadora de calorías [Fórmula de Harris-Benedict]</h2>
+                </div>
+
+                <div class="about" id="about">
+                    <p>Esta calculadora de calorías permite calcular la cantidad de calorías que una persona necesita consumir diariamente para mantener su peso actual, perder peso o ganar peso, dependiendo de su nivel de actividad física y otros factores.</p>
+                </div>
+
+                <div class="calculator" id="calculate">
+                    <h1>Ingresar datos:</h1>
+                    <form id="calorie-form">
+                        <div class="form-container">
+                            <div class="grid-calculator">
+                                <div class="input-group">
+                                    <label for="weight"><span class="material-symbols-rounded">weight</span>Peso <span class="unit-badge">kg</span></label>
+                                    <input type="number" id="weight" name="weight" min="20" max="350" step="any" required>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="height"><span class="material-symbols-rounded">square_foot</span>Altura <span class="unit-badge">cm</span></label>
+                                    <input type="number" id="height" name="height" min="80" max="250" step="any" required>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="age"><span class="material-symbols-rounded">cake</span>Edad</label>
+                                    <input type="number" id="age" name="age" min="10" max="120" required>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="gender"><span class="material-symbols-rounded">switch_account</span>Género</label>
+                                    <select id="gender" name="gender" required>
+                                        <option value="">Seleccione</option>
+                                        <option value="male">Masculino</option>
+                                        <option value="female">Femenino</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="flex-calculator">
+                                <div class="input-group">
+                                    <label for="activity">Nivel de actividad física</label>
+                                    <select id="activity" name="activity" required>
+                                        <option value="">Seleccione</option>
+                                        <option value="sedentary">Sedentario</option>
+                                        <option value="light">Ligero</option>
+                                        <option value="moderate">Moderado</option>
+                                        <option value="active">Activo</option>
+                                        <option value="very-active">Muy activo</option>
+                                    </select>
+                                </div>
+
+                                <div class="input-group">
+                                    <button type="submit">Calcular</button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="result">
+                    <div class="table-general">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th colspan="3">Resultados</th>
+                                </tr>
+                                <tr>
+                                    <th>Calorías de mantenimiento</th>
+                                    <th>Déficit (recomendado)</th>
+                                    <th>Superávit (recomendado)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td id="maintenance-calories">-</td>
+                                    <td id="deficit-calories">-</td>
+                                    <td id="surplus-calories">-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-macros">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th colspan="3">Macronutrientes</th>
+                                </tr>
+                                <tr>
+                                    <th>Proteínas (g)</th>
+                                    <th>Carbohidratos (g)</th>
+                                    <th>Grasas (g)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td id="protein-grams">-</td>
+                                    <td id="carbs-grams">-</td>
+                                    <td id="fat-grams">-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 Calculadora de calorías</p>
+        </footer>
+    </body>
+</html>
