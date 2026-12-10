@@ -33,6 +33,18 @@ footer {
     margin-top: 32px;
 }
 
+.fa.fa-github{
+    color: #cbd5e1;
+    transition: color 0.25s ease, transform 0.25s ease;
+    font-size: 30px;
+}
+
+
+.fa.fa-github:hover{
+    color: #006e28;
+    transform: translateY(-1px);
+}
+
 section {
     display: flex;
     flex-direction: column;
@@ -214,7 +226,7 @@ section {
     width: 100%;
     min-height: 48px;
     padding: 12px 14px;
-    border: 1.5px solid #334155;
+    border: 1.5px solid #000000;
     border-radius: 12px;
     font-family: inherit;
     font-size: 1rem;
@@ -230,21 +242,26 @@ section {
 
 .input-group input:focus,
 .input-group select:focus {
+    border: 2px solid #006d2a;
     border-color: #006d2a;
     box-shadow: 0 0 0 3px rgba(0, 109, 42, 0.18);
 }
 
 .input-group button[type="submit"] {
-    background-color: #006d2a;
+    font-size: 20px;
+    font-weight: 900;
+    height: 80px;
+    background-color: #000000;
     border-color: #006d2a;
-    color: #ffffff;
+    color: #006d2a;
     font-weight: 700;
     cursor: pointer;
 }
 
 .input-group button[type="submit"]:hover {
-    background-color: #005521;
+    background-color: #666666;
     border-color: #005521;
+    color: #00661f;
     transform: translateY(-1px);
 }
 
@@ -271,6 +288,8 @@ section {
     padding: 12px;
     margin: 16px auto;
     overflow-x: auto;
+    border: 1.5px solid #000000;
+    border-radius: 14px;
 }
 
 table {
